@@ -7,7 +7,6 @@ namespace Netto\Services;
 use Carbon\Carbon;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\{DB, Http, Log};
-use Illuminate\Http\Client\ConnectionException;
 use Netto\Exceptions\NettoException;
 
 abstract class ReindexService
@@ -109,7 +108,7 @@ abstract class ReindexService
     /**
      * @param string $url
      * @return array
-     * @throws NettoException|ConnectionException
+     * @throws NettoException
      */
     private function parse(string $url): array
     {

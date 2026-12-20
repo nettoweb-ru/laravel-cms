@@ -11,7 +11,6 @@ use Netto\Services\SearchService as BaseService;
 abstract class SiteSearchService extends BaseService
 {
     private const TABLE = 'cms__search';
-    private const MAX_NAME_LENGTH = 2048;
 
     protected function getBuilder(): Builder
     {
@@ -91,7 +90,7 @@ abstract class SiteSearchService extends BaseService
     protected function prepareBuilder(Builder &$builder, string $query): void
     {
         $builder
-            ->selectRaw("id, url, updated_at, name, content, match(name,meta,content) against ('".$query."') as score")
+            ->selectRaw("id, url, updated_at, name, content, match(name,meta,content) against (?) as score", [$query])
             ->where('lang_id', get_current_language_id())
             ->whereFullText(['name', 'meta', 'content'], $query)
             ->orderBy('score', 'desc')
