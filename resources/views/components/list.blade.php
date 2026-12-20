@@ -27,20 +27,20 @@
 
     <x-slot:buttons>
         @if (!empty($actions['create']))
-            <button class="btn btn-bg btn-blue create js-link js-list-button" data-url="{{ $actions['create'] }}" data-type="create" title="{{ __('main.title_create') }}"></button>
+            <button class="btn btn-bg btn-blue create disabled js-link js-list-button" disabled="disabled" data-url="{{ $actions['create'] }}" data-type="create" title="{{ __('main.title_create') }}"></button>
         @endif
         @if ($search)
-            <button class="btn btn-bg btn-blue search js-list-button" data-type="search" title="{{ __('main.title_find') }}"></button>
+            <button class="btn btn-bg btn-blue search disabled js-list-button" disabled="disabled" data-type="search" title="{{ __('main.title_find') }}"></button>
         @endif
         @if (!empty($actions['downloadCsv']))
-            <button class="btn btn-bg btn-blue file-type-csv js-list-button" data-type="downloadCsv" data-url="{{ $actions['downloadCsv'] }}" title="{{ __('main.title_download_csv') }}"></button>
+            <button class="btn btn-bg btn-blue file-type-csv disabled js-list-button" disabled="disabled" data-type="downloadCsv" data-url="{{ $actions['downloadCsv'] }}" title="{{ __('main.title_download_csv') }}"></button>
         @endif
-        <button class="btn btn-bg btn-blue invert-selection js-list-button" data-type="invert" title="{{ __('main.title_invert') }}"></button>
+        <button class="btn btn-bg btn-blue invert-selection disabled js-list-button" disabled="disabled" data-type="invert" title="{{ __('main.title_invert') }}"></button>
         @if (!empty($actions['toggle']))
-            <button class="btn btn-bg btn-blue toggle-on js-list-button" data-type="toggle" data-url="{{ $actions['toggle'] }}" title="{{ __('main.title_toggle') }}"></button>
+            <button class="btn btn-bg btn-blue toggle-on disabled js-list-button" disabled="disabled" data-type="toggle" data-url="{{ $actions['toggle'] }}" title="{{ __('main.title_toggle') }}"></button>
         @endif
         @if (!empty($actions['delete']))
-            <button class="btn btn-bg btn-red remove js-list-button" data-type="delete" data-url="{{ $actions['delete'] }}" title="{{ __('main.title_delete') }}"></button>
+            <button class="btn btn-bg btn-red remove disabled js-list-button" disabled="disabled" data-type="delete" data-url="{{ $actions['delete'] }}" title="{{ __('main.title_delete') }}"></button>
         @endif
     </x-slot:buttons>
 

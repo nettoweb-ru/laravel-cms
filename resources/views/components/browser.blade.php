@@ -19,17 +19,17 @@
     </x-slot:head>
 
     <x-slot:buttons>
-        <button class="btn btn-bg btn-blue up js-list-button" data-type="up" title="{{ __('main.title_folder_up') }}"></button>
+        <button class="btn btn-bg btn-blue up disabled js-list-button" data-type="up" disabled="disabled" title="{{ __('main.title_folder_up') }}"></button>
         @if (!empty($actions['directory']))
-            <button class="btn btn-bg btn-blue add-folder js-list-button" data-type="directory" data-url="{{ $actions['directory'] }}" title="{{ __('main.title_folder_new') }}" data-message="{{ __('main.general_browser_dir_prompt') }}"></button>
+            <button class="btn btn-bg btn-blue add-folder disabled js-list-button" data-type="directory" disabled="disabled" data-url="{{ $actions['directory'] }}" title="{{ __('main.title_folder_new') }}" data-message="{{ __('main.general_browser_dir_prompt') }}"></button>
         @endif
         @if (!empty($actions['upload']))
-            <button class="btn btn-bg btn-blue upload js-list-button" data-type="upload" data-url="{{ $actions['upload'] }}" title="{{ __('main.title_upload') }}"></button>
+            <button class="btn btn-bg btn-blue upload disabled js-list-button" data-type="upload" disabled="disabled" data-url="{{ $actions['upload'] }}" title="{{ __('main.title_upload') }}"></button>
             <input type="file" class="hidden js-upload" />
         @endif
-        <button class="btn btn-bg btn-blue invert-selection js-list-button" data-type="invert" title="{{ __('main.title_invert') }}"></button>
+        <button class="btn btn-bg btn-blue invert-selection disabled js-list-button" data-type="invert" disabled="disabled" title="{{ __('main.title_invert') }}"></button>
         @if (!empty($actions['delete']))
-            <button class="btn btn-bg btn-red remove js-list-button" data-type="delete" data-url="{{ $actions['delete'] }}" title="{{ __('main.title_delete') }}"></button>
+            <button class="btn btn-bg btn-red remove disabled js-list-button" data-type="delete" disabled="disabled" data-url="{{ $actions['delete'] }}" title="{{ __('main.title_delete') }}"></button>
         @endif
     </x-slot:buttons>
 
