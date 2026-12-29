@@ -215,9 +215,6 @@ class CmsServiceProvider extends ServiceProvider
             __DIR__.'/../stub/vite.config.js' => base_path('vite.config.js'),
             __DIR__.'/../stub/storage' => storage_path('app'),
             __DIR__.'/../stub/storage/public' => storage_path('app/public'),
-            __DIR__.'/../stub/storage/public/files' => storage_path('app/public/files'),
-            __DIR__.'/../stub/storage/public/images' => storage_path('app/public/images'),
-            __DIR__.'/../stub/storage/public/auto' => storage_path('app/public/auto'),
         ], 'nettoweb-laravel-cms');
 
         $this->publishes([
