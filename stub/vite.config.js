@@ -5,7 +5,7 @@ export default defineConfig({
     plugins: [
         laravel({
             input: [
-                'resources/css/styles.css',
+                'resources/css/styles.scss',
                 'resources/css/error.scss',
                 'resources/css/netto/app.scss',
                 'resources/css/netto/form.scss',

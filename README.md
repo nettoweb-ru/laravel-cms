@@ -25,8 +25,8 @@ FLUSH PRIVILEGES;
 Change to projects directory and run (replace all examples with actual values):
 
 ```shell
-# Create new Laravel 10 project
-composer create-project laravel/laravel=10 yourdomain.com --prefer-dist
+# Create new Laravel 12 project
+composer create-project laravel/laravel=12 yourdomain.com --prefer-dist
 
 # Change to project directory
 cd yourdomain.com

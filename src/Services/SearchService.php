@@ -110,6 +110,6 @@ abstract class SearchService
 
     protected function sanitize(string $string): string
     {
-        return urldecode(strip_tags($string));
+        return htmlspecialchars(strip_tags(urldecode($string)));
     }
 }
