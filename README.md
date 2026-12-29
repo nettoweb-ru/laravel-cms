@@ -38,7 +38,7 @@ nano config/app.php
 # Install required packages
 composer require nettoweb/laravel-cms
 
-# Review your package.json file and add the following dependencies:
+# Review your package.json file and add the following dependencies
 {
   "axios": "1.14.0",
   "laravel-vite-plugin": "^2.1.0",
@@ -46,7 +46,7 @@ composer require nettoweb/laravel-cms
   "vite": "^7.3.1"
 }
 
-# Review your vite.config file and add the following lines to input section:
+# Review your vite.config file and add the following lines to input section
 [
     'resources/css/styles.css',
     'resources/css/error.scss',
