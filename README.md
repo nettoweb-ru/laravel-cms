@@ -84,7 +84,7 @@ php artisan vendor:publish --tag=nettoweb-laravel-cms --force
 find /var/www/yourdomain.com -type d -exec chmod 0755 {} \;
 find /var/www/yourdomain.com -type f -exec chmod 0644 {} \;
 
-# Set permissions to Laravel directories
+# Set permissions to Laravel directories if required
 chmod -R 0777 /var/www/yourdomain.com/storage/
 chmod -R 0775 /var/www/yourdomain.com/bootstrap/cache/
 
