@@ -38,6 +38,17 @@ nano config/app.php
 # Install required packages
 composer require nettoweb/laravel-cms
 
+# Review your package.json file and add the following dependencies:
+{
+  "axios": "1.14.0",
+  "laravel-vite-plugin": "^2.1.0",
+  "sass": "^1.97.3",
+  "vite": "^7.3.1"
+}
+
+# Install NVM packages
+npm install
+
 # Apply database migrations
 php artisan migrate
 
@@ -56,7 +67,7 @@ chmod -R 0775 /var/www/yourdomain.com/bootstrap/cache/
 php artisan storage:link
 ```
 
-Use **admin@admin.com** and **password** to access the administrative section by opening the URL (replace *127.0.0.1* with actual value):
+Launch your project and use **admin@admin.com** and **password** to access the administrative section by opening the URL (replace *127.0.0.1* with actual value):
 > http://127.0.0.1/admin
 
 ## Licensing
