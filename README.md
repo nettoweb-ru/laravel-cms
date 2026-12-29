@@ -42,7 +42,7 @@ composer require nettoweb/laravel-cms
 php artisan migrate
 
 # Publish assets
-php artisan vendor:publish --tag=nettoweb-laravel-cms
+php artisan vendor:publish --tag=nettoweb-laravel-cms --force
 
 # Be sure to set correct permissions to files and folders
 find /var/www/yourdomain.com -type d -exec chmod 0755 {} \;
